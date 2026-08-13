@@ -69,12 +69,12 @@ docker-compose up --build
 ## 🔐 Environment Variables
 
 Create `.env` file:
-
+```bash
 DATABASE_URL=postgresql://postgres:yourpassword@localhost:5432/saas_boilerplate
 SECRET_KEY=yoursecretkey
 ALGORITHM=HS256
 ACCESS_TOKEN_EXPIRE_MINUTES=30
-
+```
 ---
 
 ## 📡 API Endpoints
