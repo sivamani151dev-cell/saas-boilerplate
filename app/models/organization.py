@@ -20,5 +20,5 @@ class Organization(Base):
     created_at = Column(DateTime(timezone=True), server_default=func.now())
 
     memberships = relationship("Membership", backref="organization")
-    projects = relationship("Projects", backref="organization")
+    projects = relationship("Project", backref="organization")
     api_keys = relationship("APIKey", backref="organization")

@@ -53,7 +53,7 @@ def get_tasks(project_id: int, db : Session = Depends(get_db), current_user : Us
         raise HTTPException(status_code=403, detail="Not a member")
     return db.query(Task).filter(Task.project_id == project_id).all()
 
-@router.get("/{task_id}", response_model=TaskResponse)
+@router.put("/{task_id}", response_model=TaskResponse)
 def update_task(task_id: int, update: TaskUpdate, db: Session = Depends(get_db), current_user : User = Depends(get_current_user)):
     task = db.query(Task).filter(Task.id == task_id).first()
     if not task:
