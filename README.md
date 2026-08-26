@@ -151,6 +151,10 @@ ACCESS_TOKEN_EXPIRE_MINUTES=30
 
 ---
 
+## 🚀 Live Demo
+
+**API Docs:** [https://saas-boilerplate-btpr.onrender.com/docs](https://saas-boilerplate-btpr.onrender.com/docs)
+
 ## 📬 Postman Collection
 
 Import `docs/saas_boilerplate.postman_collection.json` into Postman to test all endpoints instantly!
